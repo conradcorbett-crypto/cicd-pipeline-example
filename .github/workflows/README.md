@@ -69,12 +69,17 @@ The workflows run automatically on:
 ### Required Secrets
 The following secrets must be configured in your GitHub repository:
 
-- `OPENAI_API_KEY`: For OpenAI API access in tests
+- `OPENAI_API_KEY`: For OpenAI API access in tests (or LangSmith API key when using the LLM Gateway)
 - `LANGSMITH_API_KEY`: For LangSmith integration
 - `LANGSMITH_TRACING`: For LangSmith tracing
 - `CODECOV_TOKEN`: For coverage reporting
 - `DOCKER_USERNAME`: Your Docker Hub username
 - `DOCKER_PASSWORD`: Your Docker Hub access token
+
+### Required Variables
+Repository Actions variables (not secrets):
+
+- `OPENAI_BASE_URL`: LangSmith LLM Gateway URL (e.g. `https://gateway.smith.langchain.com/openai/v1`). Used by `test-with-results.yml` so OpenAI clients route through the gateway.
 
 ## Workflow Benefits
 

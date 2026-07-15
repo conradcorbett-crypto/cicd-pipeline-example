@@ -85,12 +85,18 @@ Run specific test categories:
 
 ### GitHub Actions Environment Setup
 
-If you enable the GitHub Actions workflow, make sure to set the following environment variable in your repository secrets:
+If you enable the GitHub Actions workflow, configure:
 
-- **`OPENAI_API_KEY`**: Your OpenAI API key
+**Repository secrets** (Settings → Secrets and variables → Actions → Secrets):
+
+- **`OPENAI_API_KEY`**: OpenAI API key, or your LangSmith API key when routing through the LLM Gateway
 - **`LANGSMITH_API_KEY`**: Your LangSmith API key
-- **`LANGSMITH_TRACING=true`**: Enable LangSmith tracing
+- **`LANGSMITH_TRACING`**: `true` to enable LangSmith tracing
+- **`LANGSMITH_ENDPOINT`**: (optional) LangSmith API endpoint if not using the default
 
+**Repository variables** (Settings → Secrets and variables → Actions → Variables):
+
+- **`OPENAI_BASE_URL`**: LangSmith LLM Gateway URL, e.g. `https://gateway.smith.langchain.com/openai/v1` (omit or leave empty to call OpenAI directly)
 
 The workflow will automatically run tests and evaluations on pull requests and pushes to main/develop branches
 

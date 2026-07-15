@@ -1,0 +1,30 @@
+.github/workflows/test-with-results.yml
+  s_2bba7a6846a7bf::t_9f7fe90debc5f1 289,329
+  s_2bba7a6846a7bf::t_bd4a13a16c4bb9 83,117,157,198
+.github/workflows/README.md
+  s_2bba7a6846a7bf::t_8c2811013f72ef 72,79-82
+  s_2bba7a6846a7bf::t_7069a0beb050fb 83
+README.md
+  s_2bba7a6846a7bf::t_8e8876bebd7e5c 88,90-92,94-97,99
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "bae095be9de1d27c0e38511cc71232aa2985bcc0",
+  "prompts": {},
+  "humans": {
+    "h_e0649daf4c2899": {
+      "author": "Conrad Corbett <conrad.corbett@langchain.dev>"
+    }
+  },
+  "sessions": {
+    "s_2bba7a6846a7bf": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "ee984020-34c3-4504-9944-515eb4800f81",
+        "model": "default"
+      },
+      "human_author": "Conrad Corbett <conrad.corbett@langchain.dev>"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+.env.example
+  s_2bba7a6846a7bf::t_a583c774c91097 2-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "2bb26f6f2d94c7c5366bf5b6cdf2e490859c854e",
+  "prompts": {},
+  "humans": {
+    "h_e0649daf4c2899": {
+      "author": "Conrad Corbett <conrad.corbett@langchain.dev>"
+    }
+  },
+  "sessions": {
+    "s_2bba7a6846a7bf": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "ee984020-34c3-4504-9944-515eb4800f81",
+        "model": "default"
+      },
+      "human_author": "Conrad Corbett <conrad.corbett@langchain.dev>"
+    }
+  }
+}

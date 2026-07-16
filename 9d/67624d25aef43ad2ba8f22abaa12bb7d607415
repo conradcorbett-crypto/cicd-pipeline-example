@@ -1,0 +1,14 @@
+.env.example
+  h_e0649daf4c2899 11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "9d67624d25aef43ad2ba8f22abaa12bb7d607415",
+  "prompts": {},
+  "humans": {
+    "h_e0649daf4c2899": {
+      "author": "Conrad Corbett <conrad.corbett@langchain.dev>"
+    }
+  }
+}
